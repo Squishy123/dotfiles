@@ -1,0 +1,14 @@
+[info]	2026-10-27 11:55:02.851860[Thread 0x00007fb28810ad40]:gui mode, Current OrcaSlicer Version 2.4.1 build 19db9aa9
+[error]	2026-10-27 11:55:05.166560[Thread 0x00007fb1d71e36c0]:Unable to open connection to spacenavd
+[warning]	2026-10-27 11:55:05.346386[Thread 0x00007fb28810ad40]:wxMediaCtrl2: native Wayland liveview disabled because GStreamer gtksink is unavailable
+[warning]	2026-10-27 11:55:05.346961[Thread 0x00007fb28810ad40]:wxMediaCtrl2: wxMediaCtrl backend is unavailable
+[warning]	2026-10-27 11:55:05.419797[Thread 0x00007fb28810ad40]:get_version, get_version not supported, return 00.00.00.00!
+[error]	2026-10-27 11:55:05.736626[Thread 0x00007fb265bf66c0]:File Metadata/plate_1.png not found from archive
+[error]	2026-10-27 11:55:05.736643[Thread 0x00007fb2657f56c0]:File Metadata/plate_1.png not found from archive
+[error]	2026-10-27 11:55:05.736791[Thread 0x00007fb266ffb6c0]:File Metadata/plate_1.png not found from archive
+[error]	2026-10-27 11:55:05.736818[Thread 0x00007fb2667f96c0]:File Metadata/plate_1.png not found from archive
+[error]	2026-10-27 11:55:05.736881[Thread 0x00007fb264ff36c0]:File Metadata/plate_1.png not found from archive
+[error]	2026-10-27 11:55:05.737159[Thread 0x00007fb28810ad40]:File Metadata/plate_1.png not found from archive
+[error]	2026-10-27 11:55:05.945510[Thread 0x00007fb28810ad40]:_parse_printer_type Unsupported printer type: Qidi Q1 Pro
+[warning]	2026-10-27 11:55:06.175588[Thread 0x00007fb28810ad40]:post_init: glcontext not ready, postpone init
+[warning]	2026-10-27 11:55:18.332471[Thread 0x00007fb1db1f66c0]:Arrange full params: {"min_obj_distance":0,"accuracy":1.000000,"parallel":1,"allow_rotations":1,"do_final_align":1,"allow_multi_materials_on_same_plate":1,"avoid_extrusion_cali_region":1,"is_seq_print":0,"bed_shrink_x":1.000000,"bed_shrink_y":1.000000,"brim_skirt_distance":0.000000,"clearance_height_to_rod":40.000000,"clearance_height_to_lid":120.000000,"clearance_radius":70.000000,"printable_height":240.000000,
