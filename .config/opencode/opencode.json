@@ -1,4 +1,23 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "permission": "ask"
+  "permission": "ask",
+  "compaction": {
+    "auto": true,
+    "keep": {
+      "tokens": 15000
+    },
+    "buffer": "20%"
+  },
+  "providers": {
+    "ollama": {
+      "name": "local-ollama-metal0",
+      "settings": {
+        "baseURL": "http://10.0.100.15:11434/v1"
+      }
+    }
+  },
+  "plugins": [
+    "@dietrichgebert/ponytail",
+    "superpowers@git+https://github.com/obra/superpowers.git"
+  ]
 }
